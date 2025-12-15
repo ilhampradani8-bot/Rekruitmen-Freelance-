@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Gabung Affiliate SOLVTECH - High Income Skill</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; -webkit-tap-highlight-color: transparent; }
+        
+        /* WARNA BRANDING */
+        :root { --primary: #F97316; }
+
+        /* INPUT STYLE */
+        .input-aff { 
+            @apply w-full p-4 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none transition-all duration-300 text-gray-800 font-medium placeholder-gray-400; 
+        }
+
+        /* ANIMASI */
+        .fade-in { animation: fadeIn 0.6s ease-out forwards; opacity: 0; transform: translateY(20px); }
+        @keyframes fadeIn { to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-orange-50/50 text-slate-800 pb-24">
+
+    <!-- WRAPPER -->
+    <div class="max-w-xl mx-auto min-h-screen bg-white shadow-2xl border-x border-gray-100 relative">
+        
+        <!-- HEADER: THE HYPE -->
+        <div class="bg-gradient-to-br from-orange-700 via-orange-600 to-red-600 px-6 pt-12 pb-16 rounded-b-[2.5rem] relative overflow-hidden text-center z-10 shadow-2xl">
+            <!-- Background Elements -->
+            <div class="absolute top-0 right-0 w-40 h-40 bg-yellow-500 rounded-full blur-3xl opacity-20 translate-x-10 -translate-y-10"></div>
+            <div class="absolute bottom-0 left-0 w-40 h-40 bg-white rounded-full blur-3xl opacity-10 -translate-x-10 translate-y-10"></div>
+
+            <div class="inline-flex items-center gap-2 bg-black/20 border border-white/10 px-3 py-1 rounded-full backdrop-blur-md mb-4 shadow-sm">
+                <span class="text-yellow-300 text-[10px] font-black uppercase tracking-widest">🔥 Komisi Closing Besar</span>
+            </div>
+            
+            <h1 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight mb-3 leading-none drop-shadow-lg">
+                SOLVTECH <br> <span class="text-orange-200">PARTNER PROGRAM</span>
+            </h1>
+            
+            <p class="text-orange-50 mt-3 text-sm leading-relaxed max-w-xs mx-auto font-medium opacity-90">
+                Ubah jejaring pertemananmu menjadi mesin uang. Kami siapkan produknya, kamu yang panen komisinya.
+            </p>
+        </div>
+
+        <!-- FORM -->
+        <form action="https://formspree.io/f/xkgqwgla" method="POST" class="px-5 -mt-8 relative z-20 space-y-8">
+
+            <!-- 1. IDENTITAS -->
+            <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-100 fade-in" style="animation-delay: 0.1s;">
+                <div class="flex items-center gap-3 mb-6 border-b border-gray-100 pb-4">
+                    <div class="w-10 h-10 rounded-full bg-orange-100 flex items-center justify-center text-orange-600 font-bold text-lg">1</div>
+                    <div>
+                        <h2 class="text-lg font-bold text-gray-900">Data Partner</h2>
+                        <p class="text-xs text-gray-400">Siapa calon top affiliate ini?</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-500 uppercase mb-2">Nama Lengkap</label>
+                        <input type="text" name="nama" required class="input-aff" placeholder="Nama Asli">
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 uppercase mb-2">WhatsApp</label>
+                            <input type="tel" name="whatsapp" required class="input-aff" placeholder="08xxxxx">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 uppercase mb-2">Domisili</label>
+                            <input type="text" name="domisili" required class="input-aff" placeholder="Kota">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-500 uppercase mb-2">Instagram / TikTok</label>
+                        <input type="text" name="sosmed" required class="input-aff" placeholder="@username">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. ASET & KOLAM UANG (FIXED BUTTONS) -->
+            <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-100 fade-in" style="animation-delay: 0.2s;">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-lg">2</div>
+                    <div>
+                        <h2 class="text-lg font-bold text-gray-900">Senjata Jualan</h2>
+                        <p class="text-xs text-gray-400">Di mana kamu akan mencari mangsa?</p>
+                    </div>
+                </div>
+
+                <p class="text-sm text-gray-500 mb-4 bg-gray-50 p-3 rounded-lg border-l-4 border-blue-500">
+                    Pilih metode yang <strong>paling kamu kuasai</strong> (Bisa lebih dari satu):
+                </p>
+                
+                <div class="grid grid-cols-2 gap-3 mb-6">
+                    <!-- Tombol 1: WA Story -->
+                    <label class="cursor-pointer relative group">
+                        <input type="checkbox" name="channel[]" value="WA Story" class="peer sr-only">
+                        <div class="p-4 rounded-xl border-2 border-gray-200 hover:border-orange-300 transition-all peer-checked:border-orange-500 peer-checked:bg-orange-50 peer-checked:shadow-md flex flex-col items-center text-center gap-2 h-full">
+                            <span class="text-2xl group-hover:scale-110 transition-transform">📱</span>
+                            <span class="text-xs font-bold text-gray-600 peer-checked:text-orange-700">WhatsApp Story</span>
+                        </div>
+                        <!-- Centang Icon -->
+                        <div class="absolute top-2 right-2 opacity-0 peer-checked:opacity-100 transition-opacity text-orange-600">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                        </div>
+                    </label>
+
+                    <!-- Tombol 2: Komunitas -->
+                    <label class="cursor-pointer relative group">
+                        <input type="checkbox" name="channel[]" value="Komunitas" class="peer sr-only">
+                        <div class="p-4 rounded-xl border-2 border-gray-200 hover:border-orange-300 transition-all peer-checked:border-orange-500 peer-checked:bg-orange-50 peer-checked:shadow-md flex flex-col items-center text-center gap-2 h-full">
+                            <span class="text-2xl group-hover:scale-110 transition-transform">👥</span>
+                            <span class="text-xs font-bold text-gray-600 peer-checked:text-orange-700">Grup/Komunitas</span>
+                        </div>
+                        <div class="absolute top-2 right-2 opacity-0 peer-checked:opacity-100 transition-opacity text-orange-600">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                        </div>
+                    </label>
+
+                    <!-- Tombol 3: Konten Video -->
+                    <label class="cursor-pointer relative group">
+                        <input type="checkbox" name="channel[]" value="Konten Video" class="peer sr-only">
+                        <div class="p-4 rounded-xl border-2 border-gray-200 hover:border-orange-300 transition-all peer-checked:border-orange-500 peer-checked:bg-orange-50 peer-checked:shadow-md flex flex-col items-center text-center gap-2 h-full">
+                            <span class="text-2xl group-hover:scale-110 transition-transform">🎥</span>
+                            <span class="text-xs font-bold text-gray-600 peer-checked:text-orange-700">TikTok/Reels</span>
+                        </div>
+                        <div class="absolute top-2 right-2 opacity-0 peer-checked:opacity-100 transition-opacity text-orange-600">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                        </div>
+                    </label>
+
+                    <!-- Tombol 4: Mulut ke Mulut -->
+                    <label class="cursor-pointer relative group">
+                        <input type="checkbox" name="channel[]" value="Direct Selling" class="peer sr-only">
+                        <div class="p-4 rounded-xl border-2 border-gray-200 hover:border-orange-300 transition-all peer-checked:border-orange-500 peer-checked:bg-orange-50 peer-checked:shadow-md flex flex-col items-center text-center gap-2 h-full">
+                            <span class="text-2xl group-hover:scale-110 transition-transform">🗣️</span>
+                            <span class="text-xs font-bold text-gray-600 peer-checked:text-orange-700">Mulut ke Mulut</span>
+                        </div>
+                        <div class="absolute top-2 right-2 opacity-0 peer-checked:opacity-100 transition-opacity text-orange-600">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                        </div>
+                    </label>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-gray-500 uppercase mb-2">Berapa Target Cuan Bulan Pertama?</label>
+                    <select name="target_income" class="input-aff bg-white font-bold text-orange-600">
+                        <option>1 - 3 Juta (Pemanasan)</option>
+                        <option>3 - 5 Juta (Serius)</option>
+                        <option>5 - 10 Juta (Hardcore)</option>
+                        <option>Unlimited (Sultan Mode)</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- 3. MIND-BLOWING SALES TEST (REVISED) -->
+            <div class="bg-gray-900 p-6 rounded-2xl shadow-2xl border border-gray-800 fade-in text-white" style="animation-delay: 0.3s;">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-10 h-10 rounded-full bg-orange-600 flex items-center justify-center text-white font-bold text-lg shadow-lg shadow-orange-500/50">3</div>
+                    <div>
+                        <h2 class="text-lg font-bold text-white">Tes Insting "Pemburu"</h2>
+                        <p class="text-xs text-gray-400">Buktikan kamu bukan sales kaleng-kaleng.</p>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <!-- Skenario 1: OBJECTION HANDLING -->
+                    <div>
+                        <label class="block text-sm font-bold text-orange-400 mb-2">Skenario 1: "MAHAL BANGET!" 😡</label>
+                        <div class="bg-gray-800 p-3 rounded-lg border border-gray-700 mb-3 text-sm text-gray-300 italic">
+                            "Kamu tawarin Website SOLVTECH seharga 2 Juta. Calon klien bilang: <br>
+                            <span class="text-white font-bold">'Halah, ponakan saya bisa bikinin gratis pake wix. Mahal banget kamu!'</span>"
+                        </div>
+                        <p class="text-xs text-gray-400 mb-2">Apa skrip/jawaban "Sakti" kamu untuk membalikkan ini jadi CLOSING tanpa menurunkan harga?</p>
+                        <textarea name="jawaban_objection" rows="4" required class="input-aff bg-gray-800 border-gray-700 text-white placeholder-gray-500 focus:ring-orange-600 focus:border-orange-600" placeholder="Jawaban saya: Pak, bedanya ponakan bapak sama kami adalah..."></textarea>
+                    </div>
+
+                    <!-- Skenario 2: SELLING WITHOUT SELLING -->
+                    <div>
+                        <label class="block text-sm font-bold text-orange-400 mb-2">Skenario 2: THE HOOK 🪝</label>
+                        <div class="bg-gray-800 p-3 rounded-lg border border-gray-700 mb-3 text-sm text-gray-300 italic">
+                            "Orang benci dijualin, tapi suka beli solusi. Coba buat 1 kalimat promosi untuk jasa SOLVTECH, tapi <span class="text-red-400 font-bold">DILARANG</span> pakai kata: 'Jasa', 'Website', 'Murah', 'Diskon', atau 'Beli'."
+                        </div>
+                        <p class="text-xs text-gray-400 mb-2">Gunakan psikologi. Jual hasilnya, bukan produknya.</p>
+                        <textarea name="jawaban_hook" rows="3" required class="input-aff bg-gray-800 border-gray-700 text-white placeholder-gray-500 focus:ring-orange-600 focus:border-orange-600" placeholder="Contoh: Bikin bisnis kamu buka 24 jam walau kamu lagi tidur..."></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. KOMITMEN & DATABASE -->
+            <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-100 fade-in" style="animation-delay: 0.4s;">
+                <h2 class="text-lg font-bold text-gray-900 mb-4 border-l-4 border-orange-500 pl-3">Aset & Komitmen</h2>
+                
+                <div class="mb-6">
+                    <label class="block text-xs font-bold text-gray-500 uppercase mb-2">Total Database Kontak (WA + Sosmed)</label>
+                    <input type="text" name="database_total" required class="input-aff" placeholder="Contoh: 500 WA + 2000 IG">
+                </div>
+
+                <div class="space-y-4">
+                    <label class="flex items-start gap-3 p-4 bg-orange-50 rounded-xl cursor-pointer hover:bg-orange-100 transition border border-orange-100">
+                        <input type="checkbox" required class="mt-1 w-5 h-5 accent-orange-600 shrink-0">
+                        <div>
+                            <p class="text-sm font-bold text-orange-900">Saya Mengerti Ini Bukan "Gaji Buta"</p>
+                            <p class="text-xs text-orange-700/80">Income saya tergantung seberapa keras & cerdas saya bekerja. Tidak ada closing = Tidak ada komisi.</p>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <!-- SUBMIT BUTTON -->
+            <div class="pt-4 pb-12 fade-in" style="animation-delay: 0.5s;">
+                <button type="submit" class="w-full bg-gradient-to-r from-orange-600 to-red-600 hover:from-orange-700 hover:to-red-700 text-white font-extrabold py-5 rounded-2xl shadow-xl shadow-orange-500/30 transform transition hover:-translate-y-1 active:scale-[0.98] flex flex-col items-center justify-center gap-1 group">
+                    <span class="text-lg tracking-wide uppercase flex items-center gap-2">
+                        GABUNG SEKARANG 
+                        <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+                    </span>
+                    <span class="text-[10px] font-medium opacity-90 text-yellow-100 bg-white/20 px-2 py-0.5 rounded">Limited Slot</span>
+                </button>
+                <p class="text-center text-gray-400 text-xs mt-6 font-medium">&copy; 2025 SOLVTECH PARTNER PROGRAM</p>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>
